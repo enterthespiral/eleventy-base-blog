@@ -262,3 +262,15 @@ a[href].direct-link:focus:visited,
 :hover > a[href].direct-link:visited {
 	color: #aaa;
 }
+
+/* Footer */
+footer {
+	border-top: 1px dashed var(--color-gray-20);
+	padding: 1em;
+	font-size: 0.8125em;
+	color: var(--color-gray-50);
+	text-align: center;
+}
+footer p {
+	margin: 0.25em 0;
+}

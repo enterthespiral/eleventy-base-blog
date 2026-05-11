@@ -10,7 +10,7 @@
 		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
 		<link rel="alternate" href="/feed/feed.json" type="application/json" title="{{ metadata.title }}">
 
-		{#- Uncomment this if you’d like folks to know that you used Eleventy to build your site!  #}
+		{#- Uncomment this if you'd like folks to know that you used Eleventy to build your site!  #}
 		{#- <meta name="generator" content="{{ eleventy.generator }}"> #}
 
 {#-
@@ -58,7 +58,10 @@
 			{{ content | safe }}
 		</main>
 
-		<footer></footer>
+		<footer>
+			<p>{{ metadata.title }} · <a href="/feed/feed.xml">RSS</a></p>
+			<p>Built with <a href="https://www.11ty.dev/">Eleventy</a></p>
+		</footer>
 
 		<!-- Current page: {{ page.url | htmlBaseUrl }} -->
 	</body>
